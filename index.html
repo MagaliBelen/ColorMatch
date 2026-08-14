@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ColorPalette</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Color Palette</h1>
+
+            <p>
+                Extraé colores de tus imágenes y creá
+                tu propia paleta.
+            </p>
+        </header>
+
+     <section class="upload-section">
+
+    <div class="upload-box">
+
+        <div class="upload-icon">
+            🎨
+        </div>
+
+        <h2>Elegí una imagen</h2>
+
+        <p>
+            Subí una imagen para descubrir sus colores.
+        </p>
+
+        <label for="imageInput" class="upload-button">
+            Subir imagen
+        </label>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            hidden
+        >
+
+        <div class="image-container">
+            <img id="previewImage" src="" alt="Vista previa">
+        </div>
+
+        <div class="palette-container">
+
+    <h2>Tu paleta</h2>
+
+    <div id="palette"></div>
+
+</div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>

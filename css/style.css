@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f5;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.header p {
+    font-size: 18px;
+    color: #666;
+}
+
+/* UPLOAD */
+
+.upload-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.upload-box {
+    width: 100%;
+    max-width: 600px;
+    padding: 60px 30px;
+    text-align: center;
+
+    background-color: white;
+
+    border: 2px dashed #ccc;
+    border-radius: 20px;
+}
+
+.upload-icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.upload-box h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.upload-box p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.upload-button {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background-color: #222;
+    color: white;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.upload-button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* IMAGEN */
+
+.image-container {
+    margin-top: 30px;
+    display: none;
+}
+
+.image-container img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* PALETA */
+
+.palette-container {
+    margin-top: 40px;
+    display: none;
+}
+
+.palette-container h2 {
+    margin-bottom: 20px;
+}
+
+#palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.color-card {
+    height: 180px;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+}
+
+.color-info {
+    width: 100%;
+    padding: 15px;
+
+    background-color: rgba(255, 255, 255, 0.9);
+
+    font-weight: bold;
+}
+
+
+/* ================================= */
+/* TABLET */
+/* ================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 50px 15px 30px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+    }
+
+    .header p {
+        font-size: 16px;
+    }
+
+    .upload-box {
+        padding: 45px 20px;
+    }
+
+    #palette {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .color-card {
+        height: 150px;
+    }
+}
+
+
+/* ================================= */
+/* CELULAR */
+/* ================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header {
+        padding: 35px 10px 25px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .upload-section {
+        margin-top: 15px;
+    }
+
+    .upload-box {
+        padding: 35px 15px;
+        border-radius: 15px;
+    }
+
+    .upload-icon {
+        font-size: 40px;
+    }
+
+    .upload-box h2 {
+        font-size: 22px;
+    }
+
+    .upload-box p {
+        font-size: 14px;
+    }
+
+    .upload-button {
+        width: 100%;
+        padding: 13px 20px;
+    }
+
+    .image-container img {
+        max-height: 300px;
+    }
+
+    .palette-container {
+        margin-top: 30px;
+    }
+
+    #palette {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .color-card {
+        height: 130px;
+        border-radius: 12px;
+    }
+
+    .color-info {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
