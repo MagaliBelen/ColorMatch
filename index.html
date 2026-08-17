@@ -21,41 +21,104 @@
                 tu propia paleta.
             </p>
         </header>
-
-     <section class="upload-section">
+<section class="upload-section">
 
     <div class="upload-box">
 
         <div class="upload-icon">
-            🎨
+            👕
         </div>
 
-        <h2>Elegí una imagen</h2>
+        <h2>¿Qué prenda querés analizar?</h2>
 
         <p>
-            Subí una imagen para descubrir sus colores.
+            Seleccioná qué vas a subir para encontrar colores que combinen.
         </p>
 
-        <label for="imageInput" class="upload-button">
-            Subir imagen
-        </label>
+        <select id="garmentSelect" class="garment-select">
 
-        <input
-            type="file"
-            id="imageInput"
-            accept="image/*"
-            hidden
-        >
+            <option value="">Seleccioná una prenda</option>
+
+            <option value="remera">Remera</option>
+            <option value="camisa">Camisa</option>
+            <option value="sweater">Sweater</option>
+            <option value="campera">Campera</option>
+            <option value="chaleco">Chaleco</option>
+            <option value="pantalon">Pantalón</option>
+            <option value="jean">Jean</option>
+            <option value="falda">Falda</option>
+            <option value="short">Short</option>
+            <option value="vestido">Vestido</option>
+            <option value="zapatillas">Zapatillas</option>
+            <option value="otro">Otra prenda</option>
+
+        </select>
+
+        <div id="uploadContainer" class="upload-container">
+
+            <h2>Subí una foto</h2>
+
+            <p>
+                No importa si la foto contiene otra cosa.
+                Analizaremos sus colores.
+            </p>
+
+            <label for="imageInput" class="upload-button">
+                Subir imagen
+            </label>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+                hidden
+            >
+
+        </div>
 
         <div class="image-container">
-            <img id="previewImage" src="" alt="Vista previa">
+
+            <img
+                id="previewImage"
+                src=""
+                alt="Vista previa de la prenda"
+            >
+
         </div>
+
+        <div id="combineContainer" class="combine-container">
+
+    <h2>¿Con qué querés combinarla?</h2>
+
+    <p>
+        Elegí otra prenda para recibir recomendaciones de colores.
+    </p>
+
+    <select id="combineSelect" class="garment-select">
+
+        <option value="">Seleccioná una prenda</option>
+
+    </select>
+
+</div>
 
         <div class="palette-container">
 
-    <h2>Tu paleta</h2>
+            <h2>Tu paleta</h2>
 
-    <div id="palette"></div>
+            <div id="palette"></div>
+
+        </div>
+
+        <div id="recommendationsContainer" class="recommendations-container">
+
+    <h2>🎨 Colores que combinan</h2>
+
+    <p id="recommendationDescription">
+        Basado en el color principal de tu prenda.
+    </p>
+
+    <div id="recommendations"></div>
 
 </div>
 

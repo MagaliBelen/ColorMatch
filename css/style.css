@@ -243,3 +243,113 @@ body {
         font-size: 13px;
     }
 }
+
+.upload-container {
+    display: none;
+    margin-top: 30px;
+}
+
+.garment-select {
+    width: 100%;
+    max-width: 350px;
+
+    padding: 14px 16px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    background-color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.garment-select:focus {
+    outline: none;
+    border-color: #222;
+}
+
+.combine-container {
+    display: none;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.combine-container h2 {
+    margin-bottom: 10px;
+}
+
+.combine-container p {
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.recommendations-container {
+    display: none;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.recommendations-container h2 {
+    margin-bottom: 10px;
+}
+
+.recommendations-container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+#recommendations {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.recommendation-card {
+    height: 180px;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+}
+
+.recommendation-info {
+    width: 100%;
+    padding: 15px;
+
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.recommendation-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.recommendation-hex {
+    font-size: 14px;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+
+    #recommendations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #recommendations {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .recommendation-card {
+        height: 130px;
+    }
+
+}
